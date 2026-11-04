@@ -7,8 +7,8 @@
 *Building intelligent, data-driven solutions from the ground up*
 
 [![GitHub](https://img.shields.io/badge/GitHub-areebaf29-1E3A8A?style=flat-square&logo=github&logoColor=white)](https://github.com/areebaf29)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E3A8A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-![Profile Views](https://komarev.com/ghpvc/?username=areeba-byte&style=flat-square&color=1E3A8A&label=Profile+Views)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E3A8A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/areebaf29)
+![Profile Views](https://komarev.com/ghpvc/?username=areebaf29&style=flat-square&color=1E3A8A&label=Profile+Views)
 
 </div>
 
@@ -41,6 +41,7 @@ My work spans the full lifecycle of a data project: cleaning and exploring raw d
 | **Data & ML** | `NumPy` · `Pandas` · `Matplotlib` · `Scikit-learn` · `Jupyter` |
 | **Cloud & Tools** | `AWS` · `Git` · `GitHub` · `Linux` · `VS Code` |
 | **Databases** | `MySQL` · `SQLite` |
+| **BI & Analytics** | `Power BI` · `SQL` |
 
 <br>
 
@@ -57,7 +58,7 @@ A machine-learning web application exploring gaming behaviour and generating pla
 
 `Machine Learning` `Python` `Web Application` `Database`
 
-[View Project →](https://github.com/areeba-byte/gamerIQ)
+[View Project →](https://github.com/areebaf29/gamerIQ)
 
 </td>
 <td width="33%" valign="top">
@@ -69,7 +70,7 @@ A data analysis project focused on cleaning, exploring, and extracting insights 
 
 `Data Cleaning` `EDA` `Analytics` `Visualization`
 
-[View Project →](https://github.com/areeba-byte/SNITCH)
+[View Project →](https://github.com/areebaf29/SNITCH)
 
 </td>
 <td width="33%" valign="top">
@@ -81,7 +82,7 @@ A database-oriented project focused on organizing and analysing forensic investi
 
 `Database` `Data Management` `Investigation`
 
-[View Project →](https://github.com/areeba-byte/Cassendra_forensicinvestigation)
+[View Project →](https://github.com/areebaf29/Cassendra_forensicinvestigation)
 
 </td>
 </tr>
@@ -93,7 +94,7 @@ A database-oriented project focused on organizing and analysing forensic investi
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/areeba-byte)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/areebaf29)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/areebaf29)
 
 </div>
