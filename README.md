@@ -2,99 +2,56 @@
 
 # Areeba Fatima
 
-**MCA — Data Science | Final Year**
+**MCA (Data Science) | Final Year**
 
-*Building intelligent, data-driven solutions from the ground up*
+Turning raw data into working ML applications, and learning to host them on AWS.
 
-[![GitHub](https://img.shields.io/badge/GitHub-areebaf29-1E3A8A?style=flat-square&logo=github&logoColor=white)](https://github.com/areebaf29)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E3A8A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/areebaf29)
-![Profile Views](https://komarev.com/ghpvc/?username=areebaf29&style=flat-square&color=1E3A8A&label=Profile+Views)
+[![GitHub](https://img.shields.io/badge/GitHub-areebaf29-1E3A8A?style=flat-square&logo=github&logoColor=white)](https://github.com/areebaf29) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E3A8A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/areebaf29) ![Profile Views](https://komarev.com/ghpvc/?username=areebaf29&style=flat-square&color=1E3A8A&label=Profile+Views)
 
-</div>
-
-<br>
-
-**Data Science student turning raw data into deployable ML solutions — currently building toward AWS-hosted applications.**
-
-My work spans the full lifecycle of a data project: cleaning and exploring raw data, training and evaluating models, and shaping those models into usable applications.
-
-<br>
-
-## Currently Learning
-
-- [x] ~~Exploratory Data Analysis~~ ✅ (applied on retail sales data in **SNITCH**)
-- [x] ~~Applied Machine Learning~~ ✅ (shipped a player-insights model in **gamerIQ**)
-- [ ] AWS & cloud deployment — learning to host and serve trained models, not just build them
-- [ ] End-to-end MLOps — connecting training, evaluation, and deployment into one pipeline
-
-<br>
-
-
-
-<br>
-
-## Technical Skills
-
-| Area | Stack |
-|---|---|
-| **Languages** | `Python` · `Java` · `C++` · `C` |
-| **Data & ML** | `NumPy` · `Pandas` · `Matplotlib` · `Scikit-learn` · `Jupyter` |
-| **Cloud & Tools** | `AWS` · `Git` · `GitHub` · `Linux` · `VS Code` |
-| **Databases** | `MySQL` · `SQLite` |
-| **BI & Analytics** | `Power BI` · `SQL` |
-
-<br>
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🎮 gamerIQ
-**Gaming Behaviour Analytics**
-
-A machine-learning web application exploring gaming behaviour and generating player insights.
-
-`Machine Learning` `Python` `Web Application` `Database`
-
-[View Project →](https://github.com/areebaf29/gamerIQ)
-
-</td>
-<td width="33%" valign="top">
-
-### 📈 SNITCH
-**Retail Sales Analytics**
-
-A data analysis project focused on cleaning, exploring, and extracting insights from fashion retail sales data.
-
-`Data Cleaning` `EDA` `Analytics` `Visualization`
-
-[View Project →](https://github.com/areebaf29/SNITCH)
-
-</td>
-<td width="33%" valign="top">
-
-### 🔬 Cassendra
-**Forensic Investigation System**
-
-A database-oriented project focused on organizing and analysing forensic investigation data.
-
-`Database` `Data Management` `Investigation`
-
-[View Project →](https://github.com/areebaf29/Cassendra_forensicinvestigation)
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## Let's Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/areebaf29)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/areebaf29)
+[Projects](#featured-projects) | [Open source](#open-source) | [Toolbox](#toolbox)
 
 </div>
+
+## Featured projects
+
+### [ReviewLens](https://github.com/areebaf29/reviewlens)
+Ask questions about customer reviews and get answers that cite the reviews. It mixes vector and BM25 search, and says "not enough evidence" when the reviews don't cover the question.
+
+`RAG` `Chroma` `BM25` | *Default mode returns verbatim review sentences; a language model is optional.*
+
+### [Medallion Pipeline](https://github.com/areebaf29/ecommerce-medallion-pipeline)
+Turns messy order files into clean Bronze, Silver and Gold tables, with six data-quality rules and rejected rows kept with their reasons.
+
+`PySpark` `Delta Lake` `Data quality` | *Synthetic data, run locally, not on Databricks.*
+
+### [Resume Ranker](https://github.com/areebaf29/resume-ranker)
+Ranks resumes against a job description and shows which skills matched and which are missing.
+
+`BM25` `NLP` `CLI` | *No OCR, so scanned PDFs are not supported.*
+
+### [Shipfolio](https://github.com/areebaf29/shipfolio)
+Summarizes a git repository using only what its history records, and names the source of every number.
+
+`Git` `CLI` `Python` | *Commit metadata is not verified identity.*
+
+### [Churn Prediction](https://github.com/areebaf29/customer-churn-prediction)
+Compares logistic regression, random forest and gradient boosting on telco churn, with a Streamlit app.
+
+`scikit-learn` `Streamlit` | *The dataset is added separately.*
+
+### [gamerIQ](https://github.com/areebaf29/gamerIQ)
+A Flask app that predicts addiction risk and player type from gaming habits.
+
+`Flask` `scikit-learn` | *Synthetic data, so accuracy shows how well the models learn the generating rules. Engagement is a playtime threshold, not clustering.*
+
+Also: [NexGuard](https://github.com/areebaf29/SIH-26145) (SIH 2026 monitoring design, docs only), [SNITCH](https://github.com/areebaf29/SNITCH) (sales cleaning and EDA, revenue figures unreliable), [Cassendra](https://github.com/areebaf29/Cassendra_forensicinvestigation) (forensic investigation database).
+
+## Open source
+
+- ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [dataranger #108](https://github.com/akshaysharma1088/dataranger/pull/108): Discord webhook support
+- ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [dataranger #109](https://github.com/akshaysharma1088/dataranger/pull/109): Airflow DAG example
+- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [semchunk #33](https://github.com/isaacus-dev/semchunk/pull/33): clear error for chunk sizes below one
+
+## Toolbox
+
+![Python](https://img.shields.io/badge/-Python-1E3A8A?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-1E3A8A?style=flat-square) ![C++](https://img.shields.io/badge/-C++-1E3A8A?style=flat-square&logo=cplusplus&logoColor=white) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-1E3A8A?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-1E3A8A?style=flat-square&logo=pandas&logoColor=white) ![PySpark](https://img.shields.io/badge/-PySpark-1E3A8A?style=flat-square&logo=apachespark&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-1E3A8A?style=flat-square) ![Git](https://img.shields.io/badge/-Git-1E3A8A?style=flat-square&logo=git&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-1E3A8A?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-1E3A8A?style=flat-square&logo=sqlite&logoColor=white)
