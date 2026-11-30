@@ -49,9 +49,12 @@ Also: [NexGuard](https://github.com/areebaf29/SIH-26145) (SIH 2026 monitoring de
 ## Open source
 
 <!-- OSS-LIST:START -->
-- ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [dataranger #108](https://github.com/akshaysharma1088/dataranger/pull/108): Discord webhook support
-- ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [dataranger #109](https://github.com/akshaysharma1088/dataranger/pull/109): Airflow DAG example
-- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [semchunk #33](https://github.com/isaacus-dev/semchunk/pull/33): clear error for chunk sizes below one
+- ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [quickwit-oss/tantivy-py #780](https://github.com/quickwit-oss/tantivy-py/pull/780): Raise ValueError instead of panicking when search limit is 0
+- ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [akshaysharma1088/dataranger #109](https://github.com/akshaysharma1088/dataranger/pull/109): Add an Airflow DAG example for a daily patrol
+- ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [akshaysharma1088/dataranger #108](https://github.com/akshaysharma1088/dataranger/pull/108): Support Discord webhooks in --notify-webhook
+- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [milvus-io/pymilvus #3966](https://github.com/milvus-io/pymilvus/pull/3966): fix: reject empty search data in is_legal_search_data
+- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [nmslib/hnswlib #710](https://github.com/nmslib/hnswlib/pull/710): Validate query dimensionality in knn_query
+- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [isaacus-dev/semchunk #33](https://github.com/isaacus-dev/semchunk/pull/33): Raise a clear error for chunk sizes below one
 <!-- OSS-LIST:END -->
 
 ## Toolbox
