@@ -48,9 +48,11 @@ Also: [NexGuard](https://github.com/areebaf29/SIH-26145) (SIH 2026 monitoring de
 
 ## Open source
 
+<!-- OSS-LIST:START -->
 - ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [dataranger #108](https://github.com/akshaysharma1088/dataranger/pull/108): Discord webhook support
 - ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [dataranger #109](https://github.com/akshaysharma1088/dataranger/pull/109): Airflow DAG example
 - ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [semchunk #33](https://github.com/isaacus-dev/semchunk/pull/33): clear error for chunk sizes below one
+<!-- OSS-LIST:END -->
 
 ## Toolbox
 
