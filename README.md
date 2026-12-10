@@ -49,11 +49,15 @@ Also: [NexGuard](https://github.com/areebaf29/SIH-26145) (SIH 2026 monitoring de
 ## Open source
 
 <!-- OSS-LIST:START -->
+- ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [neuml/txtai #1829](https://github.com/neuml/txtai/pull/1829): Record id offset in the Annoy backend so saved indexes pass exists()
 - ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [quickwit-oss/tantivy-py #780](https://github.com/quickwit-oss/tantivy-py/pull/780): Raise ValueError instead of panicking when search limit is 0
 - ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [akshaysharma1088/dataranger #109](https://github.com/akshaysharma1088/dataranger/pull/109): Add an Airflow DAG example for a daily patrol
 - ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [akshaysharma1088/dataranger #108](https://github.com/akshaysharma1088/dataranger/pull/108): Support Discord webhooks in --notify-webhook
+- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [stanfordnlp/dspy #11065](https://github.com/stanfordnlp/dspy/pull/11065): Preserve row boundaries in Prediction.from_completions when records carry dif...
+- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [microsoft/semantic-kernel #15022](https://github.com/microsoft/semantic-kernel/pull/15022): Python: Treat a developer message as a system message in the Anthropic, Bedro...
+- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [milvus-io/pymilvus #3988](https://github.com/milvus-io/pymilvus/pull/3988): Retry the RPC when connection recovery fails
+- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [stanfordnlp/dspy #11051](https://github.com/stanfordnlp/dspy/pull/11051): Count failed items as done in ParallelExecutor
 - ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [nmslib/hnswlib #714](https://github.com/nmslib/hnswlib/pull/714): Resume random generator state when unpickling an index
-- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [redis/redis-vl-python #914](https://github.com/redis/redis-vl-python/pull/914): Stop retrying client-side ValueError in GoogleGenAIVectorizer
 - ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [spotify/voyager #165](https://github.com/spotify/voyager/pull/165): Reject non-positive num_dimensions and M below 2 in Index constructor
 - ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [milvus-io/pymilvus #3966](https://github.com/milvus-io/pymilvus/pull/3966): fix: reject empty search data in is_legal_search_data
 - ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [nmslib/hnswlib #710](https://github.com/nmslib/hnswlib/pull/710): Validate query dimensionality in knn_query
