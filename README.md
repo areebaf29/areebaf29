@@ -53,6 +53,7 @@ Also: [NexGuard](https://github.com/areebaf29/SIH-26145) (SIH 2026 monitoring de
 - ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [quickwit-oss/tantivy-py #780](https://github.com/quickwit-oss/tantivy-py/pull/780): Raise ValueError instead of panicking when search limit is 0
 - ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [akshaysharma1088/dataranger #109](https://github.com/akshaysharma1088/dataranger/pull/109): Add an Airflow DAG example for a daily patrol
 - ![merged](https://img.shields.io/badge/-merged-6f42c1?style=flat-square) [akshaysharma1088/dataranger #108](https://github.com/akshaysharma1088/dataranger/pull/108): Support Discord webhooks in --notify-webhook
+- ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [mem0ai/mem0 #8350](https://github.com/mem0ai/mem0/pull/8350): fix(proxy): pass entity ids to search inside filters
 - ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [docling-project/docling-core #1161](https://github.com/docling-project/docling-core/pull/1161): fix: raise instead of looping when a character cannot fit the token budget
 - ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [qdrant/qdrant-client #1788](https://github.com/qdrant/qdrant-client/pull/1788): fix: keep prefetch limits when grouping local queries
 - ![open](https://img.shields.io/badge/-open-2da44e?style=flat-square) [docling-project/docling #5900](https://github.com/docling-project/docling/pull/5900): fix: detect an email message from its header block
